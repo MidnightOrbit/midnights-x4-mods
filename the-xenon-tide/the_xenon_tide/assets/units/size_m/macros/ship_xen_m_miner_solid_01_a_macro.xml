@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Xenon SE miner hull (the 9.0 successor to the S, which 9.0 no longer builds). Same x1.667 as the original: 8400 to 14000. -->
+<diff>
+  <replace sel="/macros/macro[@name='ship_xen_m_miner_solid_01_a_macro']/properties/hull/@max">14000</replace>
+</diff>

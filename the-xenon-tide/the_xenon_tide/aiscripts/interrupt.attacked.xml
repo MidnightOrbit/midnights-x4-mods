@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xenon Tide. Port of Semira's Xenon Hell (Raskasar's change).
+     Flee: Xenon NON-combat ships (miners, energy freighters) get +60 on both flee checks, so they keep
+     flying to their destination when shot at instead of fleeing.
+     Fight: only Xenon COMBAT ships (and Kha'ak, as vanilla) immediately turn on whoever attacked them.
+     Selectors match on the vanilla @value text, not position: kuertee_friendly_fire_tweaks adds a
+     check_any to the fight block, which makes the original positional selector match 2 nodes. -->
+<diff>
+  <replace sel="//handler[@name='AttackHandler']/conditions/check_any[@comment='fight or flight']/check_all[@comment='flee']//check_value[@value='((this.skill.morale * 6) + ((event.object.primarypurpose == purpose.fight) * 20) + (event.object.shieldpercentage * 2)) lt 120']">
+    <check_value value="((this.skill.morale * 6) + ((event.object.primarypurpose == purpose.fight) * 20) + (((this.trueowner == faction.xenon) and (event.object.primarypurpose != purpose.fight)) * 60) + (event.object.shieldpercentage * 2)) lt 120"/>
+  </replace>
+  <replace sel="//handler[@name='AttackHandler']/conditions/check_any[@comment='fight or flight']/check_all[@comment='flee']//check_value[@value='((event.object.combinedskill)hp - ((event.object.shield + event.object.hull) / [event.param.dps.all, 1hp].max)) gt 70']">
+    <check_value value="((event.object.combinedskill)hp - ((event.object.shield + event.object.hull) / [event.param.dps.all, 1hp].max) - (((this.trueowner == faction.xenon) and (event.object.primarypurpose != purpose.fight)) * 60)) gt 70"/>
+  </replace>
+  <replace sel='//handler[@name="AttackHandler"]/conditions/check_any[@comment="fight or flight"]/check_all[@comment="fight"]//check_value[@value="(@event.object.order.id != &apos;Attack&apos;) and ((this.trueowner == faction.xenon) or (this.trueowner == faction.khaak))"]'>
+    <check_value value="(@event.object.order.id != 'Attack') and (((this.trueowner == faction.xenon) and (event.object.primarypurpose == purpose.fight)) or (this.trueowner == faction.khaak))"/>
+  </replace>
+</diff>

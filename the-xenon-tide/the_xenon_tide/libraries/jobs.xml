@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xenon Tide: Xenon job quotas (from Semira's Xenon Hell). Comment = 9.0 vanilla value.
+     xenon_frigate_escort_m wing 3 to 5 is omitted: 9.0 vanilla is already 5. -->
+<diff>
+  <replace sel="/jobs/job[@id='xenon_free_miner_m_mineral']/quota/@galaxy">100</replace> <!-- 56 -->
+  <replace sel="/jobs/job[@id='xenon_free_miner_m_mineral']/quota/@cluster">18</replace> <!-- 8 -->
+  <replace sel="/jobs/job[@id='xenon_free_trader_m_energy']/quota/@galaxy">90</replace> <!-- 42 -->
+  <replace sel="/jobs/job[@id='xenon_free_trader_m_energy']/quota/@cluster">12</replace> <!-- 6 -->
+  <replace sel="/jobs/job[@id='xenon_carrier_patrol_xl_border_cluster']/quota/@galaxy">5</replace> <!-- 1 -->
+  <replace sel="/jobs/job[@id='xenon_carrier_patrol_xl_border_cluster']/quota/@maxgalaxy">5</replace> <!-- 1; 9.0 added maxgalaxy=1, which would cap galaxy=5 back to 1 -->
+  <replace sel="/jobs/job[@id='xenon_carrier_patrol_xl_zone_defence']/quota/@galaxy">5</replace> <!-- 2; 4.0 vanilla was 3 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_cluster']/quota/@galaxy">21</replace> <!-- 6 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_cluster']/quota/@cluster">5</replace> <!-- 3 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_defence']/quota/@galaxy">10</replace> <!-- 6 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_defence']/quota/@cluster">5</replace> <!-- 4 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_comp']/quota/@galaxy">5</replace> <!-- 2 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_comp']/quota/@maxgalaxy">18</replace> <!-- 11 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_patrol_xl_comp']/quota/@cluster">5</replace> <!-- 2 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_patrol_s_zone']/quota/@galaxy">70</replace> <!-- 59 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_patrol_s_zone']/quota/@maxgalaxy">141</replace> <!-- 94 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_patrol_s_zone']/quota/@zone">2</replace> <!-- 1 -->
+  <replace sel="/jobs/job[@id='xenon_frigate_patrol_m_zone_everywhereelse']/quota/@galaxy">61</replace> <!-- 29 -->
+  <replace sel="/jobs/job[@id='xenon_frigate_patrol_m_zone_everywhereelse']/quota/@sector">3</replace> <!-- 2 -->
+  <replace sel="/jobs/job[@id='xenon_scout_patrol_s']/quota/@galaxy">12</replace> <!-- 8 -->
+  <replace sel="/jobs/job[@id='xenon_scout_patrol_s']/quota/@maxgalaxy">24</replace> <!-- 16 -->
+  <replace sel="/jobs/job[@id='xenon_scout_patrol_s']/quota/@cluster">3</replace> <!-- 2 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_s_deepspace_single']/quota/@galaxy">23</replace> <!-- 15 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_s_deepspace_group']/quota/@galaxy">11</replace> <!-- 7 -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_escort_xl']/quota/@wing">3</replace> <!-- 2 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_escort_s_frigate']/quota/@wing">5</replace> <!-- 4 -->
+  <replace sel="/jobs/job[@id='xenon_fighter_escort_s_patrol']/quota/@wing">3</replace> <!-- 2 -->
+  <!-- K patrol fleets: 1 K + exactly 2 K escorts (user decision 2026-11-28). Vanilla <quota wing="1" variation="1"/>, i.e. about 1 escort K.
+       Exact form copied from vanilla, which omits variation for a fixed wing. Used only by the K patrol jobs; these escort Ks bring no sub-fleet. -->
+  <replace sel="/jobs/job[@id='xenon_destroyer_escort_xl_single']/quota"><quota wing="2"/></replace>
+</diff>

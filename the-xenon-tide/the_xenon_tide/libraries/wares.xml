@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xenon Tide: Xenon ship build cost halved (Xenon Hell intent: about 50% of vanilla).
+     Only the default method amounts are patched; price, build time and the Terran method are untouched.
+     Xenon K: its 9.0 cost differs from 4.0 (2908/2437/2447), so it is halved from 9.0 and rounded down to 50. -->
+<diff>
+  <!-- Xenon P: vanilla 94 EC / 79 ore / 79 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_m_fighter_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">47</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_fighter_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">39</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_fighter_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">39</replace>
+  <!-- Xenon miner: vanilla 85 EC / 71 ore / 72 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">42</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">35</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">36</replace>
+  <!-- Xenon N: vanilla 41 EC / 34 ore / 35 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">20</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">17</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">17</replace>
+  <!-- Xenon M: vanilla 48 EC / 40 ore / 40 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_02_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">24</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_02_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">20</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_fighter_02_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">20</replace>
+  <!-- Xenon I: vanilla 6049 EC / 5070 ore / 5090 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_xl_carrier_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">3000</replace>
+  <replace sel="/wares/ware[@id='ship_xen_xl_carrier_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">2500</replace>
+  <replace sel="/wares/ware[@id='ship_xen_xl_carrier_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">2500</replace>
+  <!-- Xenon K: vanilla 4560 EC / 2189 ore / 1403 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_xl_destroyer_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">2250</replace>
+  <replace sel="/wares/ware[@id='ship_xen_xl_destroyer_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">1050</replace>
+  <replace sel="/wares/ware[@id='ship_xen_xl_destroyer_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">700</replace>
+  <!-- 9.0 Xenon ships that replaced the old P/S lineup (MEASURED: 9.0 builds these, not the P or S). Same halving. -->
+  <!-- Xenon SE miner: vanilla 85 EC / 71 ore / 72 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_solid_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">42</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_solid_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">35</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_miner_solid_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">36</replace>
+  <!-- Xenon B: vanilla 120 EC / 100 ore / 100 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">60</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">50</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">50</replace>
+  <!-- Xenon PE: vanilla 110 EC / 85 ore / 85 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_02_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">55</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_02_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">42</replace>
+  <replace sel="/wares/ware[@id='ship_xen_m_corvette_02_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">42</replace>
+  <!-- Xenon F: vanilla 60 EC / 70 ore / 70 silicon -->
+  <replace sel="/wares/ware[@id='ship_xen_s_heavyfighter_01_a']/production[@method='default']/primary/ware[@ware='energycells']/@amount">30</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_heavyfighter_01_a']/production[@method='default']/primary/ware[@ware='ore']/@amount">35</replace>
+  <replace sel="/wares/ware[@id='ship_xen_s_heavyfighter_01_a']/production[@method='default']/primary/ware[@ware='silicon']/@amount">35</replace>
+</diff>

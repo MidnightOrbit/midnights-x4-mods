@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Road to Elysium. save="1" as every Egosoft DLC that adds sectors: the mod is recorded in each save, because
+     its sectors, guardian faction and anything built there live in the save. Do not remove it from a running game. -->
+<content id="ws_3848135062" version="100" name="Road to Elysium" description="Six new sectors lead out of Sol to Elysium of Light, a sunlit, unclaimed system rich in resources. The Xenon got there first: bring a capable fleet. Requires Cradle of Humanity. New game required. Planet textures: Solar System Scope, CC BY 4.0." author="Midnight" date="2026-11-29" enabled="1" save="1" sync="false" lastupdate="1795971577">
+  <dependency version="900"/>
+  <!-- Required: every new sector is Terran space and links into Mercury. -->
+  <dependency id="ego_dlc_terran" version="100" optional="false" name="Cradle of Humanity"/>
+</content>

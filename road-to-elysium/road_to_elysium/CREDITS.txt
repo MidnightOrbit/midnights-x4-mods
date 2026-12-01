@@ -1,0 +1,21 @@
+Road to Elysium - credits
+
+Planet surface textures (Ceres, Vesta, Triton, Haumea, Eris, Dysnomia, Sedna) are derived from
+Solar System Scope textures, https://www.solarsystemscope.com/textures/
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made: recoloured (tint, gamma, contrast, saturation), Triton's map shifted by half a turn,
+resized, normal maps derived from brightness, and converted to DDS (DXT5 / BC5) for X4.
+The Ceres, Eris, Haumea and Makemake sources are artistic ("fictional") maps, not survey data.
+Vesta, Triton and Haumea use the Haumea map, Dysnomia the Eris map and Sedna the Makemake map.
+
+Elysium's cloud cover is derived from the Solar System Scope Earth clouds texture (8k_earth_clouds),
+same source and licence (CC BY 4.0). Changes made: mirrored, rotated in longitude, levelled, the polar
+ice sheet removed, resized and converted to DDS. Elysium's surface, its moon, the skies and the fog
+textures are original, generated for this mod.
+
+Sky meshes and backdrop definitions are copied and adapted from X4: Foundations and the Cradle of
+Humanity DLC (© Egosoft). All rights to those assets remain with Egosoft. Neptune's materials and all
+other game assets are referenced from the game. Owning X4: Foundations and the Cradle of Humanity DLC
+is required to use this mod.

@@ -7,7 +7,13 @@ the mod itself, and any optional add-ons.
 |---|---|---|
 | [Midnight's Terran Research](midnights-terran-research/) | Player HQ research paid in Terran wares, at the same credit value | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3846161649) · [XUP add-on](https://steamcommunity.com/sharedfiles/filedetails/?id=3846322375) |
 | [Midnight's Terran Build Method Plus](midnights-terran-build-plus/) | Terran-method stations build Commonwealth ships, modules and equipment from Terran wares | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3846306118) · [XUP add-on](https://steamcommunity.com/sharedfiles/filedetails/?id=3846322450) |
+| [Terran High-Yield](terran-high-yield/) | Three mods: denser Terran production modules (up to 8x), storage (up to 16x) and haulers (up to 16x hold), unlocked by HQ research | [Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3849173808) · [Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3849174051) · [Haulers](https://steamcommunity.com/sharedfiles/filedetails/?id=3849174152) |
+| [Road to Elysium](road-to-elysium/) | Six new sectors beyond Mercury, leading to the unclaimed Elysium of Light (new game) | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3848135062) |
+| [The Xenon Tide](the-xenon-tide/) | More, bigger and deadlier Xenon fleets: a 9.0 port of Semira's Xenon Hell | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3847595010) |
 
-Both need the **Cradle of Humanity** DLC. Optional X4 Upgrade Project add-ons are in each mod's folder and on the Workshop.
+All except The Xenon Tide need the **Cradle of Humanity** DLC. Optional X4 Upgrade Project add-ons for Terran Research and Build Method Plus are in their folders and on the Workshop.
 
-License: [CC BY 4.0](LICENSE), just credit **Midnight**. Unofficial fan mods, not affiliated with Egosoft.
+License: [CC BY 4.0](LICENSE), just credit **Midnight**, for my own work. Two exceptions, explained
+in their READMEs: **The Xenon Tide** is a port of other authors' work and is not covered by this
+licence, and **Road to Elysium** includes sky meshes adapted from X4: Foundations that remain
+Egosoft's. Unofficial fan mods, not affiliated with Egosoft.

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="ws_3849858994" name="Faster Workforce Growth x10" description="Station workforce grows 10x faster (base growth 20 to 200 workers per 10 minutes). Still limited by habitat space and food/medical supplies. Affects all stations, NPC included. Use only one Faster Workforce variant at a time." author="Midnight" version="101" save="0" date="2026-12-02" sync="false" lastupdate="1796254029">
+  <text language="44" name="Faster Workforce Growth x10" description="Station workforce grows 10x faster (base growth 20 to 200 workers per 10 minutes). Still limited by habitat space and food/medical supplies. Affects all stations, NPC included. Use only one Faster Workforce variant at a time." author="Midnight"/>
+</content>

@@ -49,7 +49,7 @@ Xenon ships, so mods that change those ships change the guardians too.
 ## License
 
 My own work here (the sector design, the XML and the planet textures I made) is
-[CC BY 4.0](../LICENSE): just credit **Midnight**. Two parts are not mine to license:
+[CC BY 4.0](../../LICENSE): just credit **Midnight**. Two parts are not mine to license:
 
 - **Egosoft files.** The sky meshes in `assets/environments/cluster/` (the `mo_cluster_*_data`
   folders and `.ANI` files) and the backdrop definitions are copied from X4: Foundations and the

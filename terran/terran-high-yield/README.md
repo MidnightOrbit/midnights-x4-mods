@@ -76,7 +76,8 @@ Manual: copy the mod folder(s) you want (`terran_hiyield_core`, `terran_hiyield_
 
 **Safe to add to an existing game.** The research shows up in your HQ menu after loading.
 **Don't remove them from a game where you've used them**: modules and ships built from them would
-disappear, and the game will warn you because saves made with them need them.
+disappear. Since Production 1.03, Storage 1.02 and Haulers 1.02, saves no longer require them, so
+the game will **not** warn you if they're missing.
 
 Use either the Workshop version or a manual copy, not both at once.
 
@@ -91,7 +92,7 @@ tested in game yet.
 
 ## License
 
-[CC BY 4.0](../LICENSE). Use it, change it, put it in your own mods or modpacks. Just give me
+[CC BY 4.0](../../LICENSE). Use it, change it, put it in your own mods or modpacks. Just give me
 (**Midnight**) credit.
 
 ## Credits

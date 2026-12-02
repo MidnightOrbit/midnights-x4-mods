@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<diff>
+  <!-- Vanilla 9.00: rate="20" (workers per growth interval of 600 s). Cheat = 100000 (x5000): one tick fills any habitat. -->
+  <replace sel="/parameters/workforce/growth/@rate">100000</replace>
+</diff>

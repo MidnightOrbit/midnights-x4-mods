@@ -79,7 +79,7 @@ only one of them will win.
 
 ## License
 
-[CC BY 4.0](../LICENSE). Use it, change it, put it in your own mods or modpacks, whatever you
+[CC BY 4.0](../../LICENSE). Use it, change it, put it in your own mods or modpacks, whatever you
 like. Just give me (**Midnight**) credit.
 
 ## Credits

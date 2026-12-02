@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Terra yüksek verim Mk2</t>
     <t id="13">Terra yüksek verim Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Terra yüksek verimli üretim Mk2</t>
     <t id="122">Terra üretim hatlarını, tek bir modülün 4 modülün işini yapacağı şekilde geliştirir. Mk2 yüksek verimli üretim modüllerinin kilidini açar: standart bir Terra modülünün 4x üretimini, 4x kaynak ve 4x iş gücüyle sağlar.</t>
     <t id="131">Terra yüksek verimli üretim Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">Yüksek verimli Terra üretim modülü, Mk3. Standart modülün 8x üretimini 8x kaynaktan sağlar ve 8x iş gücü gerektirir.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">Yüksek verimli Terra üretim modülü, Mk2. Standart modülün 4x üretimini 4x kaynaktan sağlar ve 4x iş gücü gerektirir.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">Yüksek verimli Terra üretim modülü, Mk3. Standart modülün 8x üretimini 8x kaynaktan sağlar ve 8x iş gücü gerektirir.</t>
   </page>
 </language>

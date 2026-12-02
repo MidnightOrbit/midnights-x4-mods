@@ -8,7 +8,7 @@ Player HQ. Each mod works on its own, and they pair well.
 
 | Mod | What it adds | Steam Workshop |
 |---|---|---|
-| **Terran High-Yield Production** | Mk2 (4x) and Mk3 (8x) versions of the eight Terran production modules | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3849173808) |
+| **Terran High-Yield Production** | Mk2 (4x) and Mk3 (8x) versions of the eight Terran production modules and the Terran Scrap Recycler | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3849173808) |
 | **Terran High-Capacity Storage** | Mk2 to Mk5 (2x to 16x) Terran container, liquid and solid storage, in S, M and L | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3849174051) |
 | **Terran Sol-Class Haulers** | Ceres (2x), Ganymede (8x) and Jupiter (16x) hold versions of the Okinawa and Hokkaido | [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3849174152) |
 
@@ -28,7 +28,9 @@ are unchanged. The blueprints are granted the moment a research completes.
 ### Production (`terran_hiyield_core`)
 
 High-Yield Mk2 and Mk3 versions of Computronic Substrate, Energy Cells, Medical Supplies,
-Metallic Microlattice, MREs, Protein Paste, Silicon Carbide and Stimulants production.
+Metallic Microlattice, MREs, Protein Paste, Silicon Carbide and Stimulants production, plus
+(since 1.02) the Terran Scrap Recycler, which turns scrap metal into Computronic Substrate and
+Silicon Carbide. Only the Terran recycler is included, not the Commonwealth one.
 
 | Research | Cost | Time |
 |---|---|---|
@@ -84,7 +86,8 @@ I tested all three in my own game: the production and storage modules, all nine 
 and their blueprints (including adding the mods to an existing save), building the haulers, and
 the packed Workshop build. All 14 game languages are included; the extra ones are
 machine-assisted, and module and ship names come from the game's own text, so they match your
-language. Only English was checked in game.
+language. Only English was checked in game. The Scrap Recycler added in 1.02 has not been
+tested in game yet.
 
 ## License
 

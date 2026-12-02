@@ -4,6 +4,8 @@
   <add sel="/wares/production">
     <method id="terran_hiyield_mk2" name="{7710300,12}" tags="noplayerbuild"/>
     <method id="terran_hiyield_mk3" name="{7710300,13}" tags="noplayerbuild"/>
+    <method id="terran_hiyield_recycling_mk2" name="{7710300,22}" tags="noplayerbuild recycling"/>
+    <method id="terran_hiyield_recycling_mk3" name="{7710300,23}" tags="noplayerbuild recycling"/>
   </add>
   <add sel="/wares/ware[@id='computronicsubstrate']">
     <production time="600" amount="392" method="terran_hiyield_mk2" name="{7710300,12}">
@@ -172,6 +174,46 @@
       </primary>
       <effects>
         <effect type="work" product="0.65"/>
+      </effects>
+    </production>
+  </add>
+  <add sel="/wares/ware[@id='computronicsubstrate']">
+    <production time="300" amount="200" method="terran_hiyield_recycling_mk2" name="{7710300,22}" tags="noplayerbuild recycling">
+      <primary>
+        <ware ware="energycells" amount="50000"/>
+        <ware ware="scrapmetal" amount="4000"/>
+      </primary>
+      <effects>
+        <effect type="work" product="0.1"/>
+      </effects>
+    </production>
+    <production time="300" amount="400" method="terran_hiyield_recycling_mk3" name="{7710300,23}" tags="noplayerbuild recycling">
+      <primary>
+        <ware ware="energycells" amount="100000"/>
+        <ware ware="scrapmetal" amount="8000"/>
+      </primary>
+      <effects>
+        <effect type="work" product="0.1"/>
+      </effects>
+    </production>
+  </add>
+  <add sel="/wares/ware[@id='siliconcarbide']">
+    <production time="300" amount="240" method="terran_hiyield_recycling_mk2" name="{7710300,22}" tags="noplayerbuild recycling">
+      <primary>
+        <ware ware="energycells" amount="16000"/>
+        <ware ware="scrapmetal" amount="1000"/>
+      </primary>
+      <effects>
+        <effect type="work" product="0.2"/>
+      </effects>
+    </production>
+    <production time="300" amount="480" method="terran_hiyield_recycling_mk3" name="{7710300,23}" tags="noplayerbuild recycling">
+      <primary>
+        <ware ware="energycells" amount="32000"/>
+        <ware ware="scrapmetal" amount="2000"/>
+      </primary>
+      <effects>
+        <effect type="work" product="0.2"/>
       </effects>
     </production>
   </add>
@@ -484,6 +526,42 @@
         </research>
       </research>
       <component ref="prod_ter_stimulants_hiyield_mk3_macro"/>
+      <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
+    </ware>
+    <ware id="module_ter_prod_scrap_recycler_hiyield_mk2" name="{7710300,1821}" description="{7710300,1822}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
+      <price min="6878700" average="7663592" max="8448672"/>
+      <production time="777" amount="1" method="default" name="{20206,901}">
+        <primary>
+          <ware ware="computronicsubstrate" amount="396"/>
+          <ware ware="energycells" amount="524"/>
+          <ware ware="siliconcarbide" amount="84"/>
+        </primary>
+      </production>
+      <research time="10">
+        <research>
+          <ware ware="research_ter_hiyield_mk2"/>
+        </research>
+      </research>
+      <component ref="prod_ter_scrap_recycler_hiyield_mk2_macro"/>
+      <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
+    </ware>
+    <ware id="module_ter_prod_scrap_recycler_hiyield_mk3" name="{7710300,1831}" description="{7710300,1832}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
+      <price min="13757400" average="15327184" max="16897344"/>
+      <production time="777" amount="1" method="default" name="{20206,901}">
+        <primary>
+          <ware ware="computronicsubstrate" amount="792"/>
+          <ware ware="energycells" amount="1048"/>
+          <ware ware="siliconcarbide" amount="168"/>
+        </primary>
+      </production>
+      <research time="10">
+        <research>
+          <ware ware="research_ter_hiyield_mk3"/>
+        </research>
+      </research>
+      <component ref="prod_ter_scrap_recycler_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
       <owner faction="player"/>
     </ware>

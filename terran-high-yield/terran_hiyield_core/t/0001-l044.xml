@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Terran High-Yield Mk2</t>
     <t id="13">Terran High-Yield Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Terran High-Yield Production Mk2</t>
     <t id="122">Refines Terran production lines so a single module does the work of 4. Unlocks Mk2 high-yield production modules: 4x the output of a standard Terran module, from 4x the inputs, with 4x the workforce.</t>
     <t id="131">Terran High-Yield Production Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">A high-yield Terran production module, Mk3. Produces 8x the output of the standard module from 8x the inputs, and needs 8x the workforce.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">A high-yield Terran production module, Mk2. Produces 4x the output of the standard module from 4x the inputs, and needs 4x the workforce.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">A high-yield Terran production module, Mk3. Produces 8x the output of the standard module from 8x the inputs, and needs 8x the workforce.</t>
   </page>
 </language>

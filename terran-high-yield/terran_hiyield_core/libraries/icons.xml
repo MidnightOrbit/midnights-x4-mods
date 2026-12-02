@@ -17,4 +17,6 @@
   <icon name="module_prod_ter_siliconcarbide_hiyield_mk3_macro" texture="extensions\ego_dlc_terran\assets\textures\ui\stationmodules\prod_ter_siliconcarbide_macro.tga" height="256" width="256"/>
   <icon name="module_prod_ter_stimulants_hiyield_mk2_macro" texture="extensions\ego_dlc_terran\assets\textures\ui\stationmodules\prod_ter_stimulants_macro.tga" height="256" width="256"/>
   <icon name="module_prod_ter_stimulants_hiyield_mk3_macro" texture="extensions\ego_dlc_terran\assets\textures\ui\stationmodules\prod_ter_stimulants_macro.tga" height="256" width="256"/>
+  <icon name="module_prod_ter_scrap_recycler_hiyield_mk2_macro" texture="extensions\ego_dlc_terran\assets\textures\ui\stationmodules\prod_ter_scrap_recycler_macro.tga" height="256" width="256"/>
+  <icon name="module_prod_ter_scrap_recycler_hiyield_mk3_macro" texture="extensions\ego_dlc_terran\assets\textures\ui\stationmodules\prod_ter_scrap_recycler_macro.tga" height="256" width="256"/>
 </icons>

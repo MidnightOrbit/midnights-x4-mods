@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Haut rendement terrien Mk2</t>
     <t id="13">Haut rendement terrien Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Production terrienne à haut rendement Mk2</t>
     <t id="122">Optimise les chaînes de production terriennes pour qu'un seul module fasse le travail de 4. Débloque les modules de production à haut rendement Mk2 : 4x la production d'un module terrien standard, pour 4x les ressources et 4x la main-d'œuvre.</t>
     <t id="131">Production terrienne à haut rendement Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">Module de production terrien à haut rendement, Mk3. Produit 8x la production du module standard à partir de 8x les ressources, et nécessite 8x la main-d'œuvre.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">Module de production terrien à haut rendement, Mk2. Produit 4x la production du module standard à partir de 4x les ressources, et nécessite 4x la main-d'œuvre.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">Module de production terrien à haut rendement, Mk3. Produit 8x la production du module standard à partir de 8x les ressources, et nécessite 8x la main-d'œuvre.</t>
   </page>
 </language>

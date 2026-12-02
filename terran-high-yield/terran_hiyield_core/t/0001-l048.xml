@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Ziemska wysoka wydajność Mk2</t>
     <t id="13">Ziemska wysoka wydajność Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Ziemska produkcja wysokowydajna Mk2</t>
     <t id="122">Udoskonala ziemskie linie produkcyjne tak, aby jeden moduł wykonywał pracę 4 modułów. Odblokowuje wysokowydajne moduły produkcyjne Mk2: 4x produkcja standardowego ziemskiego modułu, z 4x surowców i z 4x siłą roboczą.</t>
     <t id="131">Ziemska produkcja wysokowydajna Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">Wysokowydajny ziemski moduł produkcyjny, Mk3. Wytwarza 8x tyle co moduł standardowy z 8x surowców i potrzebuje 8x siły roboczej.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">Wysokowydajny ziemski moduł produkcyjny, Mk2. Wytwarza 4x tyle co moduł standardowy z 4x surowców i potrzebuje 4x siły roboczej.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">Wysokowydajny ziemski moduł produkcyjny, Mk3. Wytwarza 8x tyle co moduł standardowy z 8x surowców i potrzebuje 8x siły roboczej.</t>
   </page>
 </language>

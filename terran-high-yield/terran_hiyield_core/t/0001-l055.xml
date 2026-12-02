@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Alto rendimento terrestre Mk2</t>
     <t id="13">Alto rendimento terrestre Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Produção terrestre de alto rendimento Mk2</t>
     <t id="122">Aperfeiçoa as linhas de produção terrestres para que um único módulo faça o trabalho de 4. Desbloqueia módulos de produção de alto rendimento Mk2: 4x a produção de um módulo terrestre padrão, com 4x os recursos e 4x a força de trabalho.</t>
     <t id="131">Produção terrestre de alto rendimento Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">Módulo de produção terrestre de alto rendimento, Mk3. Produz 8x o rendimento do módulo padrão a partir de 8x os recursos e precisa de 8x a força de trabalho.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">Módulo de produção terrestre de alto rendimento, Mk2. Produz 4x o rendimento do módulo padrão a partir de 4x os recursos e precisa de 4x a força de trabalho.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">Módulo de produção terrestre de alto rendimento, Mk3. Produz 8x o rendimento do módulo padrão a partir de 8x os recursos e precisa de 8x a força de trabalho.</t>
   </page>
 </language>

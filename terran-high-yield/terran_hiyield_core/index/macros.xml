@@ -18,5 +18,7 @@
     <entry name="prod_ter_siliconcarbide_hiyield_mk3_macro" value="extensions\terran_hiyield_core\assets\structures\production\macros\prod_ter_siliconcarbide_hiyield_mk3_macro"/>
     <entry name="prod_ter_stimulants_hiyield_mk2_macro" value="extensions\terran_hiyield_core\assets\structures\production\macros\prod_ter_stimulants_hiyield_mk2_macro"/>
     <entry name="prod_ter_stimulants_hiyield_mk3_macro" value="extensions\terran_hiyield_core\assets\structures\production\macros\prod_ter_stimulants_hiyield_mk3_macro"/>
+    <entry name="prod_ter_scrap_recycler_hiyield_mk2_macro" value="extensions\terran_hiyield_core\assets\structures\production\macros\prod_ter_scrap_recycler_hiyield_mk2_macro"/>
+    <entry name="prod_ter_scrap_recycler_hiyield_mk3_macro" value="extensions\terran_hiyield_core\assets\structures\production\macros\prod_ter_scrap_recycler_hiyield_mk3_macro"/>
   </add>
 </diff>

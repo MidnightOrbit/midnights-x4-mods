@@ -4,6 +4,8 @@
   <page id="7710300" title="Terran High-Yield Production" descr="Methods, research and modules" voice="no">
     <t id="12">Teranský vysoký výnos Mk2</t>
     <t id="13">Teranský vysoký výnos Mk3</t>
+    <t id="22">{7710300,12} - {20206,1101}</t>
+    <t id="23">{7710300,13} - {20206,1101}</t>
     <t id="121">Teranská vysoce výnosná výroba Mk2</t>
     <t id="122">Zdokonaluje teranské výrobní linky tak, aby jediný modul odvedl práci 4 modulů. Odemyká vysoce výnosné výrobní moduly Mk2: 4x výstup standardního teranského modulu z 4x surovin a s 4x pracovní silou.</t>
     <t id="131">Teranská vysoce výnosná výroba Mk3</t>
@@ -56,5 +58,9 @@
     <t id="1731">{20104,15801} Mk3</t>
     <t id="1732">Vysoce výnosný teranský výrobní modul, Mk3. Vyrábí 8x výstup standardního modulu z 8x surovin a potřebuje 8x pracovní sílu.</t>
     <t id="1733">{20104,15803} Mk3</t>
+    <t id="1821">{20104,140101} Mk2</t>
+    <t id="1822">Vysoce výnosný teranský výrobní modul, Mk2. Vyrábí 4x výstup standardního modulu z 4x surovin a potřebuje 4x pracovní sílu.</t>
+    <t id="1831">{20104,140101} Mk3</t>
+    <t id="1832">Vysoce výnosný teranský výrobní modul, Mk3. Vyrábí 8x výstup standardního modulu z 8x surovin a potřebuje 8x pracovní sílu.</t>
   </page>
 </language>

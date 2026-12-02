@@ -19,6 +19,7 @@
           <add_blueprints wares="ware.module_ter_prod_proteinpaste_hiyield_mk2"/>
           <add_blueprints wares="ware.module_ter_prod_siliconcarbide_hiyield_mk2"/>
           <add_blueprints wares="ware.module_ter_prod_stimulants_hiyield_mk2"/>
+          <add_blueprints wares="ware.module_ter_prod_scrap_recycler_hiyield_mk2"/>
         </do_if>
         <do_if value="ware.research_ter_hiyield_mk3.research.unlocked">
           <add_blueprints wares="ware.module_ter_prod_computronicsubstrate_hiyield_mk3"/>
@@ -29,6 +30,7 @@
           <add_blueprints wares="ware.module_ter_prod_proteinpaste_hiyield_mk3"/>
           <add_blueprints wares="ware.module_ter_prod_siliconcarbide_hiyield_mk3"/>
           <add_blueprints wares="ware.module_ter_prod_stimulants_hiyield_mk3"/>
+          <add_blueprints wares="ware.module_ter_prod_scrap_recycler_hiyield_mk3"/>
         </do_if>
       </actions>
     </library>

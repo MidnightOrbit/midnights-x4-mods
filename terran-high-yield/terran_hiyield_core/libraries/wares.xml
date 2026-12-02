@@ -199,7 +199,7 @@
         </research>
       </research>
     </ware>
-    <ware id="module_ter_prod_computronicsubstrate_hiyield_mk2" name="{7710300,1021}" description="{7710300,1022}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_computronicsubstrate_hiyield_mk2" name="{7710300,1021}" description="{7710300,1022}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="16880296" average="19859172" max="22838048"/>
       <production time="800" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -215,8 +215,9 @@
       </research>
       <component ref="prod_ter_computronicsubstrate_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_computronicsubstrate_hiyield_mk3" name="{7710300,1031}" description="{7710300,1032}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_computronicsubstrate_hiyield_mk3" name="{7710300,1031}" description="{7710300,1032}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="33760592" average="39718344" max="45676096"/>
       <production time="800" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -232,8 +233,9 @@
       </research>
       <component ref="prod_ter_computronicsubstrate_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_energycells_hiyield_mk2" name="{7710300,1121}" description="{7710300,1122}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_energycells_hiyield_mk2" name="{7710300,1121}" description="{7710300,1122}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1639544" average="1885476" max="2168296"/>
       <production time="175" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -249,8 +251,9 @@
       </research>
       <component ref="prod_ter_energycells_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_energycells_hiyield_mk3" name="{7710300,1131}" description="{7710300,1132}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_energycells_hiyield_mk3" name="{7710300,1131}" description="{7710300,1132}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="3279088" average="3770952" max="4336592"/>
       <production time="175" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -266,8 +269,9 @@
       </research>
       <component ref="prod_ter_energycells_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_medicalsupplies_hiyield_mk2" name="{7710300,1221}" description="{7710300,1222}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_medicalsupplies_hiyield_mk2" name="{7710300,1221}" description="{7710300,1222}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1205064" average="1417724" max="1630384"/>
       <production time="336" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -283,8 +287,9 @@
       </research>
       <component ref="prod_ter_medicalsupplies_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_medicalsupplies_hiyield_mk3" name="{7710300,1231}" description="{7710300,1232}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_medicalsupplies_hiyield_mk3" name="{7710300,1231}" description="{7710300,1232}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2410128" average="2835448" max="3260768"/>
       <production time="336" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -300,8 +305,9 @@
       </research>
       <component ref="prod_ter_medicalsupplies_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_metallicmicrolattice_hiyield_mk2" name="{7710300,1321}" description="{7710300,1322}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_metallicmicrolattice_hiyield_mk2" name="{7710300,1321}" description="{7710300,1322}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="426636" average="501924" max="577212"/>
       <production time="152" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -317,8 +323,9 @@
       </research>
       <component ref="prod_ter_metallicmicrolattice_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_metallicmicrolattice_hiyield_mk3" name="{7710300,1331}" description="{7710300,1332}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_metallicmicrolattice_hiyield_mk3" name="{7710300,1331}" description="{7710300,1332}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="853272" average="1003848" max="1154424"/>
       <production time="152" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -334,8 +341,9 @@
       </research>
       <component ref="prod_ter_metallicmicrolattice_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_terranmre_hiyield_mk2" name="{7710300,1421}" description="{7710300,1422}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_terranmre_hiyield_mk2" name="{7710300,1421}" description="{7710300,1422}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2133060" average="2509484" max="2885908"/>
       <production time="436" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -351,8 +359,9 @@
       </research>
       <component ref="prod_ter_mre_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_terranmre_hiyield_mk3" name="{7710300,1431}" description="{7710300,1432}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_terranmre_hiyield_mk3" name="{7710300,1431}" description="{7710300,1432}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4266120" average="5018968" max="5771816"/>
       <production time="436" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -368,8 +377,9 @@
       </research>
       <component ref="prod_ter_mre_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_proteinpaste_hiyield_mk2" name="{7710300,1521}" description="{7710300,1522}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_proteinpaste_hiyield_mk2" name="{7710300,1521}" description="{7710300,1522}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="5171684" average="6084336" max="6996988"/>
       <production time="592" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -385,8 +395,9 @@
       </research>
       <component ref="prod_ter_proteinpaste_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_proteinpaste_hiyield_mk3" name="{7710300,1531}" description="{7710300,1532}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_proteinpaste_hiyield_mk3" name="{7710300,1531}" description="{7710300,1532}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="10343368" average="12168672" max="13993976"/>
       <production time="592" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -402,8 +413,9 @@
       </research>
       <component ref="prod_ter_proteinpaste_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_siliconcarbide_hiyield_mk2" name="{7710300,1621}" description="{7710300,1622}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_siliconcarbide_hiyield_mk2" name="{7710300,1621}" description="{7710300,1622}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2836648" average="3337232" max="3837816"/>
       <production time="486" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -419,8 +431,9 @@
       </research>
       <component ref="prod_ter_siliconcarbide_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_siliconcarbide_hiyield_mk3" name="{7710300,1631}" description="{7710300,1632}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_siliconcarbide_hiyield_mk3" name="{7710300,1631}" description="{7710300,1632}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="5673296" average="6674464" max="7675632"/>
       <production time="486" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -436,8 +449,9 @@
       </research>
       <component ref="prod_ter_siliconcarbide_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_stimulants_hiyield_mk2" name="{7710300,1721}" description="{7710300,1722}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_stimulants_hiyield_mk2" name="{7710300,1721}" description="{7710300,1722}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="9938804" average="11692708" max="13446612"/>
       <production time="707" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -453,8 +467,9 @@
       </research>
       <component ref="prod_ter_stimulants_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_prod_stimulants_hiyield_mk3" name="{7710300,1731}" description="{7710300,1732}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_prod_stimulants_hiyield_mk3" name="{7710300,1731}" description="{7710300,1732}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="19877608" average="23385416" max="26893224"/>
       <production time="707" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -470,6 +485,7 @@
       </research>
       <component ref="prod_ter_stimulants_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
   </add>
 </diff>

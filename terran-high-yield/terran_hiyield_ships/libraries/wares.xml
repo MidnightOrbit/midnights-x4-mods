@@ -38,7 +38,7 @@
         </research>
       </research>
     </ware>
-    <ware id="ship_ter_l_trans_container_01_a_ceres" name="{7710302,1011}" description="{7710302,1012}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_trans_container_01_a_ceres" name="{7710302,1011}" description="{7710302,1012}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="7602706" average="8944360" max="10286014"/>
       <production time="117" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -49,8 +49,9 @@
       </production>
       <component ref="ship_ter_l_trans_container_01_ceres_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_trans_container_01_a_ganymede" name="{7710302,1021}" description="{7710302,1022}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_trans_container_01_a_ganymede" name="{7710302,1021}" description="{7710302,1022}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="30410824" average="35777440" max="41144056"/>
       <production time="117" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -61,8 +62,9 @@
       </production>
       <component ref="ship_ter_l_trans_container_01_ganymede_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_trans_container_01_a_jupiter" name="{7710302,1031}" description="{7710302,1032}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_trans_container_01_a_jupiter" name="{7710302,1031}" description="{7710302,1032}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="60821648" average="71554880" max="82288112"/>
       <production time="117" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -73,8 +75,9 @@
       </production>
       <component ref="ship_ter_l_trans_container_01_jupiter_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_solid_01_a_ceres" name="{7710302,1111}" description="{7710302,1112}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_solid_01_a_ceres" name="{7710302,1111}" description="{7710302,1112}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="4852226" average="5708500" max="6564776"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -85,8 +88,9 @@
       </production>
       <component ref="ship_ter_l_miner_solid_01_ceres_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_solid_01_a_ganymede" name="{7710302,1121}" description="{7710302,1122}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_solid_01_a_ganymede" name="{7710302,1121}" description="{7710302,1122}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="19408904" average="22834000" max="26259104"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -97,8 +101,9 @@
       </production>
       <component ref="ship_ter_l_miner_solid_01_ganymede_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_solid_01_a_jupiter" name="{7710302,1131}" description="{7710302,1132}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_solid_01_a_jupiter" name="{7710302,1131}" description="{7710302,1132}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="38817808" average="45668000" max="52518208"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -109,8 +114,9 @@
       </production>
       <component ref="ship_ter_l_miner_solid_01_jupiter_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_liquid_01_a_ceres" name="{7710302,1211}" description="{7710302,1212}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_liquid_01_a_ceres" name="{7710302,1211}" description="{7710302,1212}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="4852226" average="5708500" max="6564776"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -121,8 +127,9 @@
       </production>
       <component ref="ship_ter_l_miner_liquid_01_ceres_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_liquid_01_a_ganymede" name="{7710302,1221}" description="{7710302,1222}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_liquid_01_a_ganymede" name="{7710302,1221}" description="{7710302,1222}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="19408904" average="22834000" max="26259104"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -133,8 +140,9 @@
       </production>
       <component ref="ship_ter_l_miner_liquid_01_ganymede_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="ship_ter_l_miner_liquid_01_a_jupiter" name="{7710302,1231}" description="{7710302,1232}" transport="ship" volume="1" tags="ship">
+    <ware id="ship_ter_l_miner_liquid_01_a_jupiter" name="{7710302,1231}" description="{7710302,1232}" transport="ship" volume="1" tags="missiononly nodiplomacyblueprint ship">
       <price min="38817808" average="45668000" max="52518208"/>
       <production time="75" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -145,6 +153,7 @@
       </production>
       <component ref="ship_ter_l_miner_liquid_01_jupiter_macro"/>
       <restriction licence="generaluseship"/>
+      <owner faction="player"/>
     </ware>
   </add>
 </diff>

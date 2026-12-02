@@ -51,7 +51,7 @@
         </research>
       </research>
     </ware>
-    <ware id="module_ter_stor_container_l_hiyield_mk2" name="{7710301,1021}" description="{7710301,1022}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_l_hiyield_mk2" name="{7710301,1021}" description="{7710301,1022}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1556606" average="1831302" max="2105998"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -67,8 +67,9 @@
       </research>
       <component ref="storage_ter_l_container_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_l_hiyield_mk3" name="{7710301,1031}" description="{7710301,1032}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_l_hiyield_mk3" name="{7710301,1031}" description="{7710301,1032}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="3113212" average="3662604" max="4211996"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -84,8 +85,9 @@
       </research>
       <component ref="storage_ter_l_container_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_l_hiyield_mk4" name="{7710301,1041}" description="{7710301,1042}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_l_hiyield_mk4" name="{7710301,1041}" description="{7710301,1042}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="6226424" average="7325208" max="8423992"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -101,8 +103,9 @@
       </research>
       <component ref="storage_ter_l_container_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_l_hiyield_mk5" name="{7710301,1051}" description="{7710301,1052}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_l_hiyield_mk5" name="{7710301,1051}" description="{7710301,1052}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="12452848" average="14650416" max="16847984"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -118,8 +121,9 @@
       </research>
       <component ref="storage_ter_l_container_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_l_hiyield_mk2" name="{7710301,1121}" description="{7710301,1122}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_l_hiyield_mk2" name="{7710301,1121}" description="{7710301,1122}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1556606" average="1831302" max="2105998"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -135,8 +139,9 @@
       </research>
       <component ref="storage_ter_l_liquid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_l_hiyield_mk3" name="{7710301,1131}" description="{7710301,1132}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_l_hiyield_mk3" name="{7710301,1131}" description="{7710301,1132}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="3113212" average="3662604" max="4211996"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -152,8 +157,9 @@
       </research>
       <component ref="storage_ter_l_liquid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_l_hiyield_mk4" name="{7710301,1141}" description="{7710301,1142}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_l_hiyield_mk4" name="{7710301,1141}" description="{7710301,1142}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="6226424" average="7325208" max="8423992"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -169,8 +175,9 @@
       </research>
       <component ref="storage_ter_l_liquid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_l_hiyield_mk5" name="{7710301,1151}" description="{7710301,1152}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_l_hiyield_mk5" name="{7710301,1151}" description="{7710301,1152}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="12452848" average="14650416" max="16847984"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -186,8 +193,9 @@
       </research>
       <component ref="storage_ter_l_liquid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_l_hiyield_mk2" name="{7710301,1221}" description="{7710301,1222}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_l_hiyield_mk2" name="{7710301,1221}" description="{7710301,1222}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1556606" average="1831302" max="2105998"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -203,8 +211,9 @@
       </research>
       <component ref="storage_ter_l_solid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_l_hiyield_mk3" name="{7710301,1231}" description="{7710301,1232}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_l_hiyield_mk3" name="{7710301,1231}" description="{7710301,1232}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="3113212" average="3662604" max="4211996"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -220,8 +229,9 @@
       </research>
       <component ref="storage_ter_l_solid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_l_hiyield_mk4" name="{7710301,1241}" description="{7710301,1242}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_l_hiyield_mk4" name="{7710301,1241}" description="{7710301,1242}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="6226424" average="7325208" max="8423992"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -237,8 +247,9 @@
       </research>
       <component ref="storage_ter_l_solid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_l_hiyield_mk5" name="{7710301,1251}" description="{7710301,1252}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_l_hiyield_mk5" name="{7710301,1251}" description="{7710301,1252}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="12452848" average="14650416" max="16847984"/>
       <production time="671" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -254,8 +265,9 @@
       </research>
       <component ref="storage_ter_l_solid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_m_hiyield_mk2" name="{7710301,1321}" description="{7710301,1322}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_m_hiyield_mk2" name="{7710301,1321}" description="{7710301,1322}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1041426" average="1225206" max="1408986"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -271,8 +283,9 @@
       </research>
       <component ref="storage_ter_m_container_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_m_hiyield_mk3" name="{7710301,1331}" description="{7710301,1332}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_m_hiyield_mk3" name="{7710301,1331}" description="{7710301,1332}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2082852" average="2450412" max="2817972"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -288,8 +301,9 @@
       </research>
       <component ref="storage_ter_m_container_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_m_hiyield_mk4" name="{7710301,1341}" description="{7710301,1342}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_m_hiyield_mk4" name="{7710301,1341}" description="{7710301,1342}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4165704" average="4900824" max="5635944"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -305,8 +319,9 @@
       </research>
       <component ref="storage_ter_m_container_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_m_hiyield_mk5" name="{7710301,1351}" description="{7710301,1352}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_m_hiyield_mk5" name="{7710301,1351}" description="{7710301,1352}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="8331408" average="9801648" max="11271888"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -322,8 +337,9 @@
       </research>
       <component ref="storage_ter_m_container_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_m_hiyield_mk2" name="{7710301,1421}" description="{7710301,1422}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_m_hiyield_mk2" name="{7710301,1421}" description="{7710301,1422}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1041426" average="1225206" max="1408986"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -339,8 +355,9 @@
       </research>
       <component ref="storage_ter_m_liquid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_m_hiyield_mk3" name="{7710301,1431}" description="{7710301,1432}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_m_hiyield_mk3" name="{7710301,1431}" description="{7710301,1432}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2082852" average="2450412" max="2817972"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -356,8 +373,9 @@
       </research>
       <component ref="storage_ter_m_liquid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_m_hiyield_mk4" name="{7710301,1441}" description="{7710301,1442}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_m_hiyield_mk4" name="{7710301,1441}" description="{7710301,1442}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4165704" average="4900824" max="5635944"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -373,8 +391,9 @@
       </research>
       <component ref="storage_ter_m_liquid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_m_hiyield_mk5" name="{7710301,1451}" description="{7710301,1452}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_m_hiyield_mk5" name="{7710301,1451}" description="{7710301,1452}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="8331408" average="9801648" max="11271888"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -390,8 +409,9 @@
       </research>
       <component ref="storage_ter_m_liquid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_m_hiyield_mk2" name="{7710301,1521}" description="{7710301,1522}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_m_hiyield_mk2" name="{7710301,1521}" description="{7710301,1522}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1041426" average="1225206" max="1408986"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -407,8 +427,9 @@
       </research>
       <component ref="storage_ter_m_solid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_m_hiyield_mk3" name="{7710301,1531}" description="{7710301,1532}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_m_hiyield_mk3" name="{7710301,1531}" description="{7710301,1532}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2082852" average="2450412" max="2817972"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -424,8 +445,9 @@
       </research>
       <component ref="storage_ter_m_solid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_m_hiyield_mk4" name="{7710301,1541}" description="{7710301,1542}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_m_hiyield_mk4" name="{7710301,1541}" description="{7710301,1542}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4165704" average="4900824" max="5635944"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -441,8 +463,9 @@
       </research>
       <component ref="storage_ter_m_solid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_m_hiyield_mk5" name="{7710301,1551}" description="{7710301,1552}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_m_hiyield_mk5" name="{7710301,1551}" description="{7710301,1552}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="8331408" average="9801648" max="11271888"/>
       <production time="450" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -458,8 +481,9 @@
       </research>
       <component ref="storage_ter_m_solid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_s_hiyield_mk2" name="{7710301,1621}" description="{7710301,1622}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_s_hiyield_mk2" name="{7710301,1621}" description="{7710301,1622}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="606546" average="713584" max="820620"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -475,8 +499,9 @@
       </research>
       <component ref="storage_ter_s_container_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_s_hiyield_mk3" name="{7710301,1631}" description="{7710301,1632}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_s_hiyield_mk3" name="{7710301,1631}" description="{7710301,1632}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1213092" average="1427168" max="1641240"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -492,8 +517,9 @@
       </research>
       <component ref="storage_ter_s_container_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_s_hiyield_mk4" name="{7710301,1641}" description="{7710301,1642}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_s_hiyield_mk4" name="{7710301,1641}" description="{7710301,1642}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2426184" average="2854336" max="3282480"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -509,8 +535,9 @@
       </research>
       <component ref="storage_ter_s_container_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_container_s_hiyield_mk5" name="{7710301,1651}" description="{7710301,1652}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_container_s_hiyield_mk5" name="{7710301,1651}" description="{7710301,1652}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4852368" average="5708672" max="6564960"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -526,8 +553,9 @@
       </research>
       <component ref="storage_ter_s_container_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_s_hiyield_mk2" name="{7710301,1721}" description="{7710301,1722}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_s_hiyield_mk2" name="{7710301,1721}" description="{7710301,1722}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="606546" average="713584" max="820620"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -543,8 +571,9 @@
       </research>
       <component ref="storage_ter_s_liquid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_s_hiyield_mk3" name="{7710301,1731}" description="{7710301,1732}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_s_hiyield_mk3" name="{7710301,1731}" description="{7710301,1732}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1213092" average="1427168" max="1641240"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -560,8 +589,9 @@
       </research>
       <component ref="storage_ter_s_liquid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_s_hiyield_mk4" name="{7710301,1741}" description="{7710301,1742}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_s_hiyield_mk4" name="{7710301,1741}" description="{7710301,1742}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2426184" average="2854336" max="3282480"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -577,8 +607,9 @@
       </research>
       <component ref="storage_ter_s_liquid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_liquid_s_hiyield_mk5" name="{7710301,1751}" description="{7710301,1752}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_liquid_s_hiyield_mk5" name="{7710301,1751}" description="{7710301,1752}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4852368" average="5708672" max="6564960"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -594,8 +625,9 @@
       </research>
       <component ref="storage_ter_s_liquid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_s_hiyield_mk2" name="{7710301,1821}" description="{7710301,1822}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_s_hiyield_mk2" name="{7710301,1821}" description="{7710301,1822}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="606546" average="713584" max="820620"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -611,8 +643,9 @@
       </research>
       <component ref="storage_ter_s_solid_01_hiyield_mk2_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_s_hiyield_mk3" name="{7710301,1831}" description="{7710301,1832}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_s_hiyield_mk3" name="{7710301,1831}" description="{7710301,1832}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="1213092" average="1427168" max="1641240"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -628,8 +661,9 @@
       </research>
       <component ref="storage_ter_s_solid_01_hiyield_mk3_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_s_hiyield_mk4" name="{7710301,1841}" description="{7710301,1842}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_s_hiyield_mk4" name="{7710301,1841}" description="{7710301,1842}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="2426184" average="2854336" max="3282480"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -645,8 +679,9 @@
       </research>
       <component ref="storage_ter_s_solid_01_hiyield_mk4_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
-    <ware id="module_ter_stor_solid_s_hiyield_mk5" name="{7710301,1851}" description="{7710301,1852}" transport="container" volume="1" tags="module">
+    <ware id="module_ter_stor_solid_s_hiyield_mk5" name="{7710301,1851}" description="{7710301,1852}" transport="container" volume="1" tags="missiononly module nodiplomacyblueprint">
       <price min="4852368" average="5708672" max="6564960"/>
       <production time="260" amount="1" method="default" name="{20206,901}">
         <primary>
@@ -662,6 +697,7 @@
       </research>
       <component ref="storage_ter_s_solid_01_hiyield_mk5_macro"/>
       <restriction licence="station_gen_basic"/>
+      <owner faction="player"/>
     </ware>
   </add>
 </diff>

@@ -939,11 +939,11 @@
             <pilot>
               <select faction="faction.xenon" tags="tag.aipilot" />
             </pilot>
-            <position space="$C_azure_deep" x="146.4km" y="0km" z="-84.5km" />
+            <position space="$C_azure_deep" x="146.4km" y="0km" z="84.5km" />
           </create_ship>
           <append_to_list name="$Spawned" exact="$Camper" />
           <create_order id="'ProtectPosition'" object="$Camper" default="true">
-            <param name="destination" value="[$C_azure_deep, position.[146.4km, 0km, -84.5km]]" />
+            <param name="destination" value="[$C_azure_deep, position.[146.4km, 0km, 84.5km]]" />
             <param name="radius" value="8km" />
             <param name="pursuetargets" value="false" />
           </create_order>
@@ -956,17 +956,34 @@
             <pilot>
               <select faction="faction.xenon" tags="tag.aipilot" />
             </pilot>
-            <position space="$C_azure_deep" x="146.4km" y="0km" z="84.5km" />
+            <position space="$C_azure_deep" x="0.0km" y="0km" z="169.0km" />
           </create_ship>
           <append_to_list name="$Spawned" exact="$Camper" />
           <create_order id="'ProtectPosition'" object="$Camper" default="true">
-            <param name="destination" value="[$C_azure_deep, position.[146.4km, 0km, 84.5km]]" />
+            <param name="destination" value="[$C_azure_deep, position.[0.0km, 0km, 169.0km]]" />
             <param name="radius" value="8km" />
             <param name="pursuetargets" value="false" />
           </create_order>
         </do_if>
         <find_sector name="$C_crystal_halo" macro="macro.mo_cluster_03_sector001_macro" space="player.galaxy" />
         <do_if value="$C_crystal_halo">
+          <create_ship name="$Camper" macro="macro.ship_xen_m_corvette_01_a_macro" sector="$C_crystal_halo">
+            <owner exact="faction.mo_xenon_guardians" />
+            <loadout>
+              <level exact="1.0" />
+            </loadout>
+            <drop ref="ship_medium_xenon" />
+            <pilot>
+              <select faction="faction.xenon" tags="tag.aipilot" />
+            </pilot>
+            <position space="$C_crystal_halo" x="146.4km" y="0km" z="-84.5km" />
+          </create_ship>
+          <append_to_list name="$Spawned" exact="$Camper" />
+          <create_order id="'ProtectPosition'" object="$Camper" default="true">
+            <param name="destination" value="[$C_crystal_halo, position.[146.4km, 0km, -84.5km]]" />
+            <param name="radius" value="8km" />
+            <param name="pursuetargets" value="false" />
+          </create_order>
           <create_ship name="$Camper" macro="macro.ship_xen_m_corvette_01_a_macro" sector="$C_crystal_halo">
             <owner exact="faction.mo_xenon_guardians" />
             <loadout>
@@ -993,28 +1010,11 @@
             <pilot>
               <select faction="faction.xenon" tags="tag.aipilot" />
             </pilot>
-            <position space="$C_crystal_halo" x="-146.4km" y="0km" z="-84.5km" />
+            <position space="$C_crystal_halo" x="0.0km" y="0km" z="159.0km" />
           </create_ship>
           <append_to_list name="$Spawned" exact="$Camper" />
           <create_order id="'ProtectPosition'" object="$Camper" default="true">
-            <param name="destination" value="[$C_crystal_halo, position.[-146.4km, 0km, -84.5km]]" />
-            <param name="radius" value="8km" />
-            <param name="pursuetargets" value="false" />
-          </create_order>
-          <create_ship name="$Camper" macro="macro.ship_xen_m_corvette_01_a_macro" sector="$C_crystal_halo">
-            <owner exact="faction.mo_xenon_guardians" />
-            <loadout>
-              <level exact="1.0" />
-            </loadout>
-            <drop ref="ship_medium_xenon" />
-            <pilot>
-              <select faction="faction.xenon" tags="tag.aipilot" />
-            </pilot>
-            <position space="$C_crystal_halo" x="-137.7km" y="0km" z="79.5km" />
-          </create_ship>
-          <append_to_list name="$Spawned" exact="$Camper" />
-          <create_order id="'ProtectPosition'" object="$Camper" default="true">
-            <param name="destination" value="[$C_crystal_halo, position.[-137.7km, 0km, 79.5km]]" />
+            <param name="destination" value="[$C_crystal_halo, position.[0.0km, 0km, 159.0km]]" />
             <param name="radius" value="8km" />
             <param name="pursuetargets" value="false" />
           </create_order>
@@ -1030,11 +1030,11 @@
             <pilot>
               <select faction="faction.xenon" tags="tag.aipilot" />
             </pilot>
-            <position space="$C_midnight_verge" x="137.7km" y="0km" z="-79.5km" />
+            <position space="$C_midnight_verge" x="0.0km" y="0km" z="-159.0km" />
           </create_ship>
           <append_to_list name="$Spawned" exact="$Camper" />
           <create_order id="'ProtectPosition'" object="$Camper" default="true">
-            <param name="destination" value="[$C_midnight_verge, position.[137.7km, 0km, -79.5km]]" />
+            <param name="destination" value="[$C_midnight_verge, position.[0.0km, 0km, -159.0km]]" />
             <param name="radius" value="8km" />
             <param name="pursuetargets" value="false" />
           </create_order>

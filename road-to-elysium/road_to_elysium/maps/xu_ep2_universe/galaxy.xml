@@ -10,13 +10,13 @@
     </connection>
     <connection name="mo_cluster_02_connection" ref="clusters">
       <offset>
-        <position x="-255000000" y="0" z="60620000" />
+        <position x="-255000000" y="0" z="43300000" />
       </offset>
       <macro ref="mo_cluster_02_macro" connection="galaxy" />
     </connection>
     <connection name="mo_cluster_03_connection" ref="clusters">
       <offset>
-        <position x="-240000000" y="0" z="69280000" />
+        <position x="-255000000" y="0" z="60620000" />
       </offset>
       <macro ref="mo_cluster_03_macro" connection="galaxy" />
     </connection>

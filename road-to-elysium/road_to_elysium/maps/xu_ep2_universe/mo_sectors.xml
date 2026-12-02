@@ -12,13 +12,13 @@
       </connection>
       <connection name="mo_zone_01_to_02_connection" ref="zones">
         <offset>
-          <position x="-151555.557" y="0" z="87498.075" />
+          <position x="-151555.557" y="0" z="-87498.075" />
         </offset>
         <macro ref="mo_zone_01_to_02_macro" connection="sector" />
       </connection>
       <connection name="mo_zone_01_to_03_connection" ref="zones">
         <offset>
-          <position x="0" y="0" z="175000" />
+          <position x="-151555.557" y="0" z="87498.075" />
         </offset>
         <macro ref="mo_zone_01_to_03_macro" connection="sector" />
       </connection>
@@ -29,13 +29,13 @@
     <connections>
       <connection name="mo_zone_02_to_01_connection" ref="zones">
         <offset>
-          <position x="151555.557" y="0" z="-87498.075" />
+          <position x="151555.557" y="0" z="87498.075" />
         </offset>
         <macro ref="mo_zone_02_to_01_macro" connection="sector" />
       </connection>
       <connection name="mo_zone_02_to_03_connection" ref="zones">
         <offset>
-          <position x="151555.557" y="0" z="87498.075" />
+          <position x="0" y="0" z="175000" />
         </offset>
         <macro ref="mo_zone_02_to_03_macro" connection="sector" />
       </connection>
@@ -46,19 +46,19 @@
     <connections>
       <connection name="mo_zone_03_to_01_connection" ref="zones">
         <offset>
-          <position x="0" y="0" z="-175000" />
+          <position x="151555.557" y="0" z="-87498.075" />
         </offset>
         <macro ref="mo_zone_03_to_01_macro" connection="sector" />
       </connection>
       <connection name="mo_zone_03_to_02_connection" ref="zones">
         <offset>
-          <position x="-151555.557" y="0" z="-87498.075" />
+          <position x="0" y="0" z="-175000" />
         </offset>
         <macro ref="mo_zone_03_to_02_macro" connection="sector" />
       </connection>
       <connection name="mo_zone_03_to_04_connection" ref="zones">
         <offset>
-          <position x="-142895.24" y="0" z="82498.185" />
+          <position x="0" y="0" z="165000" />
         </offset>
         <macro ref="mo_zone_03_to_04_macro" connection="sector" />
       </connection>
@@ -69,7 +69,7 @@
     <connections>
       <connection name="mo_zone_04_to_03_connection" ref="zones">
         <offset>
-          <position x="142895.24" y="0" z="-82498.185" />
+          <position x="0" y="0" z="-165000" />
         </offset>
         <macro ref="mo_zone_04_to_03_macro" connection="sector" />
       </connection>
